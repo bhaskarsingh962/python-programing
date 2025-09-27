@@ -1,0 +1,1 @@
+print(car1.__model)
